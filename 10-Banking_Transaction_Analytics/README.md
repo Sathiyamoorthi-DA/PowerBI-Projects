@@ -1,194 +1,195 @@
-# 🏦 Banking Transaction Analysis Dashboard
+<div align="center">
+
+# 💳 Banking Transaction Analysis — Executive & Transaction Intelligence Dashboard
+
+### Power BI Dashboard | Banking & Transaction Analytics
+
+**Transaction Performance · Customer Segments · Geographic Insights · Audit & Risk Monitoring**
+
+📅 **Active View:** Year 2025 (Dynamic Metric: Total Amount)
+
+[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/en-in/microsoft-365/excel)
+[![Banking Analytics](https://img.shields.io/badge/Banking-Transaction%20Analytics-003B71?style=for-the-badge)]()
+
+</div>
+
+---
 
 ## 📊 Project Overview
 
-The **Banking Transaction Analysis Dashboard** is an interactive Power BI business intelligence solution designed to analyze banking transactions, customer segments, transaction performance, fees, taxes, and customer demographics.
+This project presents an interactive **Banking Transaction Analysis Dashboard** built in **Microsoft Power BI** to track transaction volume and value, fee and tax generation, customer segment activity, transaction status reliability, state-level distribution, and granular transaction records.
 
-The dashboard transforms banking transaction data into actionable business insights through interactive KPIs, charts, slicers, navigation, dynamic metrics, and detailed transaction-level analysis.
+The report is structured across two complementary views—**Overview Analysis** and **Transactions**—with dynamic metric switching and interactive slicers so stakeholders can move from high-level performance trends to row-level transaction inspection.
 
-The goal of this project is to provide a centralized analytical view of banking transactions and help users monitor financial activity, transaction trends, customer behavior, and transaction performance.
+### 🎯 Business Objectives
 
----
-
-## 🎯 Business Objectives
-
-The dashboard is designed to answer key banking business questions:
-
-- What is the total transaction amount?
-- How many transactions are processed?
-- What is the average transaction value?
-- How much revenue is generated through transaction fees?
-- What is the total tax associated with transactions?
-- How is transaction amount changing over time?
-- Which transaction statuses contribute the highest transaction amount?
-- Which customer segments generate the highest transaction value?
-- Which states contribute the highest transaction amount?
-- Which transaction types are most frequently used?
-- How does transaction activity differ by gender?
-- How is banking performance changing compared with the previous year?
-- What are the details of individual transactions?
+- Monitor total transaction value, transaction counts, average transaction size, fees, and tax across reporting periods.
+- Track monthly transaction trends and transaction completion vs. failure/pending rates.
+- Evaluate transaction value across customer segments and gender demographics.
+- Compare state-level transaction distribution and transaction-type fee/tax contributions.
+- Support granular transaction-level auditing and operational review in the Transactions view.
 
 ---
 
-## 📌 Dashboard Pages
+## 🖼️ Dashboard Preview
 
-### 1. Overview Analysis
+### Overview Analysis Dashboard
 
-Provides an executive-level summary of banking transaction performance.
+<img src="Screenshots/Overview%20Analysis.png" alt="Banking Transaction Analysis - Overview Analysis" width="100%">
 
-Key components:
+<br>
+*High-level view of transaction KPIs, monthly volume/value trends, status breakdown, customer segments, state rankings, transaction types, and gender split.*
 
-- Total Amount
-- Total Transactions
-- Average Transaction Value
-- Total Fees
-- Total Tax
-- Year-over-Year KPI indicators
-- Total Amount by Month
-- Total Amount by Transaction Status
-- Total Amount by Customer Segment
-- Total Amount by State
-- Transaction Type Analysis
-- Total Amount by Gender
-- Dynamic Metrics
-- Interactive slicers
+### Transactions Detail Dashboard
+
+<img src="Screenshots/Transactions.png" alt="Banking Transaction Analysis - Transactions View" width="100%">
+
+<br>
+*Granular transaction table displaying Transaction ID, Customer Name, Transaction Date, Transaction Type, Transaction Status, Gender, Customer Segment, State, Total Amount, Total Fees, and Total Tax.*
 
 ---
 
-### 2. Transactions
+## 📈 Key Performance Indicators
 
-Provides detailed transaction-level analysis.
+The dashboard highlights the following key metrics (shown for **2025** with **Total Amount** selected):
 
-Key components:
+| KPI | Dashboard Value | YoY Comparison |
+|---|---:|---|
+| Total Amount | ₹ 137.53M | 1.41% Vs Previous Year |
+| Total Transactions | 14.94K | -0.57% Vs Previous Year |
+| Avg Transaction Value | ₹ 9.20K | 1.98% Vs Previous Year |
+| Total Fees | ₹ 216.94K | -0.17% Vs Previous Year |
+| Total Tax | ₹ 39.04K | -0.26% Vs Previous Year |
 
-- Transaction ID
-- Customer Name
-- Transaction Date
-- Transaction Type
-- Transaction Status
-- Gender
-- Customer Segment
-- State
-- Total Amount
-- Total Fees
-- Total Tax
-- Detailed Transaction Table
-- Year filtering
-- Dynamic metric selection
-- Occupation filtering
-- Category filtering
+*Values are displayed as presented in the portfolio dashboard screenshots.*
 
 ---
 
-## 🔄 Interactive Features
+## 📊 Dashboard Features & Analysis
 
-The dashboard includes:
+### 1️⃣ Overview Analysis
 
-- 📅 Year filtering
-- 👤 Occupation filtering
-- 🏦 Category filtering
-- 🔄 Dynamic metric selection
-- 📈 Year-over-Year KPI comparison
-- 🟢🔴 Conditional KPI indicators
-- 🧭 Page navigation
-- 📊 Interactive charts and tables
-- 🎯 Cross-filtering between visuals
-- 🔍 Detailed transaction-level analysis
-- 📋 Transaction data exploration
+Provides a consolidated snapshot of banking transaction performance and customer behavior.
+
+**Key visualizations & breakdowns:**
+- **Monthly Trend (`Total Amount by Month`):** Area/line trend from Jan to Dec (peaking around July and dipping in September in the 2025 view).
+- **Transaction Status (`Total Amount by Transaction Status`):** Donut breakdown across **Success** (₹ 117.4M / 85.4%), **Failed** (₹ 14.4M / 10.4%), and **Pending** (₹ 5.8M / 4.2%).
+- **Customer Segment (`Total Amount by Customer Segment`):** Horizontal bar comparison across **Retail** (₹ 76M), **Premium** (₹ 26M), **SME** (₹ 21M), **Corporate** (₹ 9M), and **Wealth** (₹ 6M).
+- **Geographic Distribution (`Total Amount by State`):** Ranked state breakdown led by **Maharashtra** (₹ 22M), **Karnataka** (₹ 16M), **Gujarat** (₹ 15M), **Tamil Nadu** (₹ 14M), **Uttar Pradesh** (₹ 13M), **Madhya Pradesh** (₹ 12M), **Haryana** (₹ 8M), and **Kerala** (₹ 7M).
+- **Transaction Type Matrix (`Transaction Type Analysis`):** Multi-column matrix comparing **Amount**, **Fees**, **Tax**, and **Transactions** across **Loan EMI**, **Transfer**, **Deposit**, **Investment**, **Card Payment**, **Withdrawal**, **Bill Payment**, **Interest Credit**, **Refund**, and **Fee Charge**.
+- **Demographic Split (`Total Amount by gender`):** Donut breakdown comparing **Female** (₹ 72.6M / 52.8%) and **Male** (₹ 65.0M / 47.2%).
+
+### 2️⃣ Transactions View
+
+Provides a detailed, filterable transaction ledger for operational drill-down and exception review.
+
+**Key details:**
+- Displays persistent top KPI cards alongside a multi-column transaction table.
+- Columns include **Transaction ID**, **Customer_Name**, **Transaction Date**, **Transaction Type**, **Transaction Status**, **Gender**, **Customer Segment**, **State**, **Total Amount**, **Total Fees**, and **Total Tax**.
+- Supports filtering via left-panel slicers (**Year**, **Dynamic Matrics**, **Occupation**, **Category**) and page navigation buttons (**Overview Analysis**, **Transactions**).
 
 ---
 
-## 📈 Key KPIs
+## 💡 Key Business Insights
 
-The dashboard tracks important banking performance indicators such as:
+Based on the displayed dashboard views:
 
-| KPI | Purpose |
+| Business Area | Key Insight |
 |---|---|
-| Total Amount | Monitor total transaction value |
-| Total Transactions | Monitor transaction volume |
-| Average Transaction Value | Monitor average transaction size |
-| Total Fees | Monitor fee generation |
-| Total Tax | Monitor transaction-related tax |
-| Transaction Success % | Monitor successful transactions |
-| Failed Transactions | Monitor transaction failures |
-| Pending Transactions | Monitor pending transactions |
+| Transaction Value | Total amount reached **₹ 137.53M** across **14.94K** transactions in the displayed 2025 view, with an average transaction value of **₹ 9.20K**. |
+| Success vs. Exceptions | **85.4%** (₹ 117.4M) of total amount is marked **Success**, while **10.4%** (₹ 14.4M) is **Failed** and **4.2%** (₹ 5.8M) is **Pending**. |
+| Top Customer Segment | **Retail** accounts for the largest share of transaction value (**₹ 76M**), ahead of **Premium** (**₹ 26M**) and **SME** (**₹ 21M**). |
+| Leading Transaction Types | **Loan EMI** (**₹ 40.0M**, 2.8K transactions), **Transfer** (**₹ 36.2M**, 2.5K transactions), and **Deposit** (**₹ 20.3M**, 1.5K transactions) lead transaction value in the matrix. |
+| Geographic Concentration | **Maharashtra** (**₹ 22M**), **Karnataka** (**₹ 16M**), and **Gujarat** (**₹ 15M**) lead the displayed state rankings. |
+| Gender Distribution | Transaction amount is fairly balanced with a slight edge toward **Female** (**52.8%**, ₹ 72.6M) versus **Male** (**47.2%**, ₹ 65.0M). |
+
+---
+
+## 📉 Visualizations Used
+
+The dashboard combines multiple Power BI components to support both executive monitoring and detail exploration:
+
+- **KPI Cards** — Total Amount, Total Transactions, Avg Transaction Value, Total Fees, and Total Tax with YoY percentage indicators.
+- **Line / Area Chart** — Monthly transaction trend (`Total Amount by Month`).
+- **Donut Charts** — Transaction status share and gender split.
+- **Bar Charts** — Customer segment and state-wise comparisons.
+- **Matrix & Table Visuals** — Aggregated metrics by transaction type and row-level transaction records.
+- **Page Navigation & Slicers** — View switching (`Overview Analysis` / `Transactions`) and filtering by `Year`, `Dynamic Matrics`, `Occupation`, and `Category`.
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-- Microsoft Power BI
+| Tool | Purpose |
+|---|---|
+| Microsoft Power BI | Interactive dashboard layout, page navigation, and visuals |
+| Power Query | Data cleaning, shaping, and transformation |
+| DAX | KPI measures, YoY comparisons, and dynamic metric logic |
+| Microsoft Excel | Source dataset preparation and validation |
+
+---
+
+## 📂 Repository Structure
+
+```text
+Banking-Transaction-Analysis/
+│
+├── README.md
+│
+├── Screenshots/
+│   ├── Overview Analysis.png
+│   └── Transactions.png
+│
+├── dataset/
+│   └── Banking_Transactions_Dataset.xlsx
+│
+└── dashboard/
+    └── Banking_Transaction_Analysis.pbix
+```
+
+*Repository structure is a suggested organization. Include only files that are actually available in your project.*
+
+---
+
+## 🚀 How to Explore the Project
+
+1. Download or clone this repository.
+2. Open the dataset in Microsoft Excel to explore the source data.
+3. Open the `.pbix` file using Power BI Desktop.
+4. Explore the interactive dashboard.
+5. Use the Financial Year and State filters to analyze different business periods and regions.
+
+---
+
+## 🎓 Skills Demonstrated
+
+- Financial Data Analysis
+- Banking KPI Analysis
+- Business Intelligence
+- Data Cleaning & Transformation
 - Power Query
-- DAX
+- DAX Measures
 - Data Modeling
-- Interactive Data Visualization
-- KPI & Performance Analysis
-- Dynamic Metrics
-- Slicers & Filters
-- Conditional Formatting
-- Page Navigation
-- Transaction Analysis
+- Interactive Dashboard Development
+- Customer Segmentation
+- Financial Performance Reporting
+- Business Insight Generation
 
 ---
 
-## 🧮 DAX & Data Analysis
+## 👨‍💻 Author
 
-The project uses DAX measures for:
+**S. Sathiyamoorthi**
 
-- Total transaction amount
-- Total transaction count
-- Average transaction value
-- Total fees
-- Total tax
-- Transaction status analysis
-- Previous Year calculations
-- Year-over-Year percentage change
-- Dynamic metric selection
-- Customer segment analysis
-- State-level transaction analysis
-- Transaction type analysis
-- Gender-based transaction analysis
+Aspiring Data Analyst | Power BI Developer
+
+📊 Specialization: Financial Analytics | Business Intelligence | Data Visualization
+
+🔗 LinkedIn: [www.linkedin.com/in/sathiyamoorthi-s-mis]
 
 ---
 
-## 💡 Business Value
+⭐ **If you find this project useful, consider giving this repository a star!**
 
-This dashboard provides a centralized view of banking transaction performance and enables users to:
-
-- Monitor overall transaction activity
-- Track transaction value and volume
-- Analyze transaction trends over time
-- Compare current performance with the previous year
-- Identify high-performing customer segments
-- Analyze transaction activity across states
-- Understand transaction type performance
-- Monitor transaction fees and taxes
-- Analyze customer demographics
-- Identify successful, failed, and pending transactions
-- Explore individual transaction records
-
----
-
-## 📷 Dashboard Preview
-
-### Overview Analysis
-
-[Add Overview Screenshot Here]
-
-### Transactions
-
-[Add Transactions Screenshot Here]
-
----
-
-## 👨‍💻 Project Author
-
-**Sathiyamoorthi S**
-
-Power BI | Data Analytics | Business Intelligence
-
----
-
-## ⭐ If you found this project useful
-
-Feel free to explore the project, review the dashboard, and connect with me for discussions about Power BI and data analytics.
+*This project is developed as a portfolio demonstration of banking analytics and business intelligence using Microsoft Power BI. Unless independently verified, the dashboard figures should be treated as illustrative portfolio data rather than official Bank of Baroda financial disclosures.*
