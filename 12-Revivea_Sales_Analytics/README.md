@@ -1,114 +1,197 @@
-# Revivea Sales Analytics Dashboard | Power BI
+<div align="center">
 
-An interactive sales analytics dashboard designed to help management monitor revenue, orders, customers, profitability, sales channels, regional performance, product categories, and monthly sales targets.
+# 🛍️ Revivea Sales Analytics — Executive Retail & E-Commerce Performance Dashboard
 
-**Created by:** Sathiyamoorthi S  
-**Tool:** Microsoft Power BI  
-**Reporting Period:** April 2026 – September 2026  
-**Domain:** Sales Analytics | MIS Reporting
+### Power BI Dashboard | Retail, D2C & Sales Analytics
 
-## Dashboard Preview
+**Executive Overview · Sales & Marketing · Products & Inventory · Regional & Business Performance**
 
-[![Revivea-sales-analytics-powerbi
-](Screenshots/revivea-sales-dashboard(1).png)](https://github.com/Sathiyamoorthi-DA/Revivea-sales-analytics-powerbi/blob/main/Screenshots/revivea-sales-dashboard%20(1).png)
+📅 **Reporting Period:** April 2026 – September 2026 (4/1/2026 – 9/30/2026)
 
-## Business Objective
+[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/en-in/microsoft-365/excel)
+[![Sales Analytics](https://img.shields.io/badge/Retail-Sales%20Analytics-C25975?style=for-the-badge)]()
 
-The objective of this project is to build an executive-level dashboard that consolidates key sales metrics into a single reporting view. It helps stakeholders monitor business performance, compare sales against targets, and explore trends across products, regions, and sales channels.
+</div>
 
-## Key Performance Indicators
+---
 
-- Total Revenue: 17.59M
-- Total Orders: 6K
-- Customers: 997
-- Average Order Value (AOV): 2.93K
-- Total Profit: 8.23M
-- Profit Margin: 46.8%
-- Target Achievement: 72.0%
+## 📊 Project Overview
 
-*Note: These values are taken from the dashboard screenshot and should be validated against the underlying dataset.*
+This project presents an interactive **Revivea Sales Analytics Dashboard** built in **Microsoft Power BI** for **Revivea** (*Activewear for a kinder, Stronger you, Comfort in Every Move*). It monitors overall revenue, orders, customer reach, average order value (AOV), profitability, target achievement, marketing channel mix, product category performance, and regional sales distribution.
 
-## Dashboard Features
+Designed with custom brand-aligned visual styling and multi-page navigation (**Executive Overview**, **Sales & Marketing**, **Products & Inventory**, **Regional & Business**), the report gives leadership a clear view of commercial performance across April 2026 to September 2026.
 
-### 1. Executive Overview
-A consolidated view of revenue, orders, customers, average order value, profitability, and achievement.
+### 🎯 Business Objectives
 
-### 2. Monthly Revenue Trend
-Tracks monthly revenue from April 2026 to September 2026 to identify growth patterns and fluctuations.
+- Monitor top-line sales KPIs including Total Revenue, Total Orders, Customers, Average Order Value (AOV), Total Profit, Profit Margin, and Sales Target Achievement.
+- Track monthly revenue momentum and compare actual monthly revenue against monthly sales targets.
+- Evaluate revenue distribution across acquisition channels (Marketplace, Organic, Meta Ads, Referral, Instagram).
+- Identify top-performing product categories and top 5 revenue-generating SKUs.
+- Compare regional sales performance across East, West, Central, North, North East, and South zones.
 
-### 3. Revenue by Channel
-Compares revenue contribution from Marketplace, Organic, Meta Ads, Referral, and Instagram.
+---
 
-### 4. Top 5 Products by Revenue
-Highlights the highest-revenue products to support product performance analysis.
+## 🖼️ Dashboard Preview
 
-### 5. Regional Performance
-Compares sales across East, West, Central, North, North East, and South.
+### Executive Overview Dashboard
 
-### 6. Product Category Analysis
-Evaluates revenue across Innerwear, Shapewear, Loungewear, Activewear, and Accessories.
+<img src="Screenshots/Revivea-sales-dashboard.png" alt="Revivea Sales Analytics - Executive Overview" width="100%">
 
-### 7. Actual vs Sales Target
-Compares monthly revenue with sales targets to monitor achievement and identify performance gaps.
+<br>
+*Executive overview showcasing core sales and profitability KPIs, monthly revenue trends, channel share, top 5 products, regional sales, category performance, and actual revenue vs. target comparisons.*
 
-### 8. Interactive Filters
-Allows users to filter the dashboard by date range, region, category, and channel.
+---
 
-## Business Questions Addressed
+## 📈 Key Performance Indicators
 
-- How is monthly revenue changing over time?
-- Which channels generate the most revenue?
-- Which regions contribute most to sales?
-- Which products and categories lead in revenue?
-- How does actual revenue compare with monthly targets?
-- Where should management investigate potential performance gaps?
+The dashboard highlights the following key sales and profitability metrics (**Apr 2026 – Sep 2026**):
 
-## Tools and Skills
+| KPI | Dashboard Value |
+|---|---:|
+| Total Revenue | 17.59M |
+| Total Orders | 6K |
+| Customers | 997 |
+| Average Order Value (AOV) | 2.93K |
+| Total Profit | 8.23M |
+| Profit Margin | 46.8% |
+| Achievement (vs. Target) | 72.0% |
 
-- Microsoft Power BI
-- Executive dashboard design
-- KPI reporting
-- Sales trend analysis
-- Product and regional analysis
-- Channel performance reporting
-- Actual-versus-target analysis
+*Values are displayed as presented in the portfolio dashboard screenshot.*
 
-Add Power Query, DAX, data modeling, or Excel to this list if you used those techniques in the project.
+---
 
-## Project Structure
+## 📊 Dashboard Features & Analysis
+
+### 1️⃣ Executive Revenue & Target Tracking
+
+Provides a consolidated view of monthly sales trajectory against planned targets.
+
+**Key visualizations:**
+- **Monthly Revenue Trend:** Area/line trend across **Apr-26** (2.86M), **May-26** (2.84M), **Jun-26** (3.09M — peak), **Jul-26** (2.97M), **Aug-26** (3.01M), and **Sep-26** (2.82M).
+- **Total Revenue and Total Sales Target by MonthYear:** Clustered column comparison tracking monthly actual revenue against targets (Apr-26: 2.9M vs. 4.1M; May-26: 2.8M vs. 4.0M; Jun-26: 3.1M vs. 3.8M; Jul-26: 3.0M vs. 4.1M; Aug-26: 3.0M vs. 4.1M; Sep-26: 2.8M vs. 4.2M).
+
+### 2️⃣ Sales & Marketing Channel Mix
+
+Evaluates customer acquisition and revenue contribution across digital and organic channels.
+
+**Key visualizations:**
+- **Revenue by Channel:** Donut chart breaking down the **17.59M** total revenue across **Marketplace** (21%), **Organic** (20%), **Meta Ads** (20%), **Referral** (19%), and **Instagram** (19%).
+
+### 3️⃣ Products & Inventory Performance
+
+Highlights category-level revenue balance and top-selling individual products.
+
+**Key visualizations:**
+- **Revenue by Product Category:** Column chart comparing **Innerwear** (3.7M), **Shapewear** (3.7M), **Loungewear** (3.5M), **Activewear** (3.4M), and **Accessories** (3.4M).
+- **Top 5 Products by Revenue:** Ranked horizontal bar chart highlighting **Seamless...** (0.40M), **Everyday...** (0.38M), **Yoga Pan...** (0.34M), **Tummy C...** (0.33M), and **Yoga Pan...** (0.32M).
+
+### 4️⃣ Regional & Business Performance
+
+Compares geographic sales contribution across six business regions.
+
+**Key visualizations:**
+- **Revenue by Region:** Horizontal bar chart led by **East** (3.2M), followed by **West** (2.9M), **Central** (2.9M), **North** (2.8M), **North East** (2.8M), and **South** (2.8M).
+
+---
+
+## 💡 Key Business Insights
+
+Based on the displayed Executive Overview view:
+
+| Business Area | Key Insight |
+|---|---|
+| Sales & Profitability | Generated **17.59M** in total revenue and **8.23M** in total profit across **6K** orders and **997** customers, maintaining a strong **46.8%** profit margin and **2.93K** AOV. |
+| Target Achievement | Overall sales target achievement stood at **72.0%**, with **Jun-26** recording the highest monthly revenue (**3.09M**) and closest target gap (3.1M actual vs. 3.8M target). |
+| Channel Diversification | Revenue is evenly balanced across all five channels—led slightly by **Marketplace (21%)**, **Organic (20%)**, and **Meta Ads (20%)**—reducing single-channel dependency. |
+| Category Balance | **Innerwear** and **Shapewear** co-lead category revenue at **3.7M** each, while **Loungewear** (3.5M), **Activewear** (3.4M), and **Accessories** (3.4M) show consistent demand. |
+| Regional Distribution | **East** leads regional revenue at **3.2M**, while **West**, **Central**, **North**, **North East**, and **South** contribute steadily between **2.8M** and **2.9M**. |
+
+---
+
+## 📉 Visualizations Used
+
+The dashboard combines multiple Power BI visual types and custom navigation elements:
+
+- **KPI Cards** — 7 executive cards covering Total Revenue, Total Orders, Customers, AOV, Total Profit, Profit Margin, and Achievement.
+- **Line / Area Chart** — Monthly Revenue Trend from Apr-26 to Sep-26.
+- **Donut Chart** — Revenue share by marketing/sales channel.
+- **Horizontal Bar Charts** — Revenue by Region and Top 5 Products by Revenue.
+- **Column & Clustered Column Charts** — Revenue by Product Category and Monthly Revenue vs. Sales Target comparison.
+- **Slicers & Navigation Buttons** — Interactive filters for **Date** (`4/1/2026 – 9/30/2026`), **Region**, **Category**, and **Channel**, alongside left-panel page buttons (**Executive Overview**, **Sales & Marketing**, **Products & Inventory**, **Regional & Business**).
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Power BI | Custom-themed dashboard design, interactive visuals, and page navigation |
+| Power Query | Data cleaning, transformation, and calendar/dimension modeling |
+| DAX | Sales KPIs, AOV, profit margin %, and target achievement % measures |
+| Microsoft Excel | Source sales, product, customer, and target dataset preparation |
+
+---
+
+## 📂 Repository Structure
 
 ```text
-revivea-sales-analytics-powerbi/
+Revivea-Sales-Analytics/
+│
 ├── README.md
-├── assets/
-│   └── revivea-sales-dashboard.png
-├── data/
-│   └── sample_sales_data.csv
-├── powerbi/
-│   └── revivea_sales_analytics.pbix
-└── DAX_Measures.md
+│
+├── Screenshots/
+│   └── Revivea-sales-dashboard.jpg
+│
+├── dataset/
+│   └── Revivea_Sales_Dataset.xlsx
 ```
 
-The dataset, Power BI file, and DAX documentation are optional until you upload them.
+*Repository structure is a suggested organization. Include only files that are actually available in your project.*
 
-## How to Explore the Dashboard
+---
 
-1. Download the Power BI report file if included.
-2. Open it using Microsoft Power BI Desktop.
-3. Update the data source path if required.
-4. Refresh the report.
-5. Use the slicers to explore performance by date, region, category, and channel.
+## 🚀 How to Explore the Project
 
-## Data Disclaimer
+1. Download or clone this repository.
+2. Open the dataset in Microsoft Excel to explore the source data.
+3. Open the `.pbix` file using Power BI Desktop.
+4. Explore the interactive dashboard.
+5. Use the Financial Year and State filters to analyze different business periods and regions.
 
-Revivea is presented as a portfolio/demo business. Use synthetic, anonymized, or authorized data. Do not publish confidential business information or customer personal data.
+---
 
-The displayed KPI values have not been independently validated against the underlying dataset.
+## 🎓 Skills Demonstrated
 
-## Author
+- Financial Data Analysis
+- Banking KPI Analysis
+- Business Intelligence
+- Data Cleaning & Transformation
+- Power Query
+- DAX Measures
+- Data Modeling
+- Interactive Dashboard Development
+- Customer Segmentation
+- Financial Performance Reporting
+- Business Insight Generation
 
-**Sathiyamoorthi S**
+---
 
-Portfolio Project: Revivea Sales Analytics Dashboard  
-Focus: MIS Reporting | Power BI | Business Analytics
+## 👨‍💻 Author
 
+**S. Sathiyamoorthi**
+
+Aspiring Data Analyst | Power BI Developer
+
+📊 Specialization: Financial Analytics | Business Intelligence | Data Visualization
+
+🔗 LinkedIn: [www.linkedin.com/in/sathiyamoorthi-s-mis]
+
+---
+
+⭐ **If you find this project useful, consider giving this repository a star!**
+
+*This project is developed as a portfolio demonstration of banking analytics and business intelligence using Microsoft Power BI. Unless independently verified, the dashboard figures should be treated as illustrative portfolio data rather than official Bank of Baroda financial disclosures.*
+│
+└── dashboard/
+    └── Revivea_Sales_Analytics.pbix
