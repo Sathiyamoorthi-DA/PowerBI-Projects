@@ -36,7 +36,7 @@ The report is structured across two complementary views—**Overview Analysis** 
 
 ### Overview Analysis Dashboard
 
-<img src="Screenshots/Overview%20Analysis.png" alt="Banking Transaction Analysis - Overview Analysis" width="100%">
+<img src="Screenshots/Executive.png" alt="Banking Transaction Analysis - Overview Analysis" width="100%">
 
 <br>
 *High-level view of transaction KPIs, monthly volume/value trends, status breakdown, customer segments, state rankings, transaction types, and gender split.*
