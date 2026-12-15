@@ -36,7 +36,7 @@ The dashboard is designed to answer key sales and operations business questions:
 
 ### Sales Operations Performance
 
-<img src="Screenshots/Screenshot%202026-11-23%20224314.png" alt="Sales Operations Performance" width="100%">
+<img src="Screenshots/Sales%20%26%20Operation%20(2).png" alt="Sales Operations Performance" width="100%">
 
 <br>
 
@@ -48,19 +48,19 @@ The dashboard is designed to answer key sales and operations business questions:
 
 ### Employee Performance Scorecard
 
-<img src="Screenshots/Screenshot%202026-11-23%20224314.png" alt="Employee Performance Scorecard" width="100%">
+<img src="Screenshots/Sales%20%26%20Operation%20(3).png" alt="Employee Performance Scorecard" width="100%">
 
 <br>
 
 ### Regional Performance
 
-<img src="Screenshots/Screenshot%202026-11-23%20224314.png" alt="Regional Performance" width="100%">
+<img src="Screenshots/Sales%20%26%20Operation%20(4).png" alt="Regional Performance" width="100%">
 
 <br>
 
 ### Operations Details
 
-<img src="Screenshots/Screenshot%202026-11-23%20224314.png" alt="Operations Details" width="100%">
+<img src="Screenshots/Sales%20%26%20Operation%20(5).png" alt="Operations Details" width="100%">
 
 <br>
 
