@@ -43,7 +43,7 @@ The report is structured across two complementary views—**Overview Analysis** 
 
 ### Transactions Detail Dashboard
 
-<img src="Screenshots/Transactions.png" alt="Banking Transaction Analysis - Transactions View" width="100%">
+<img src="Screenshots/Transaction.png" alt="Banking Transaction Analysis - Transactions View" width="100%">
 
 <br>
 *Granular transaction table displaying Transaction ID, Customer Name, Transaction Date, Transaction Type, Transaction Status, Gender, Customer Segment, State, Total Amount, Total Fees, and Total Tax.*
