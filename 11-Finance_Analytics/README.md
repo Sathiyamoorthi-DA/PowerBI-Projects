@@ -1,370 +1,203 @@
-\# 📊 Financial Performance \& Analysis Dashboard | Power BI
+<div align="center">
 
+# 💼 Financial Analysis Dashboard — Corporate Finance & Executive Performance
 
+### Power BI Dashboard | Financial Planning & Analysis (FP&A)
 
-\### Transforming Financial Data into Business Insights
+**Revenue & Expense Tracking · Profitability · Budget vs. Actual · Cash Flow · Product Margins**
 
+📅 **Active View:** Jan 1, 2025 – Dec 31, 2025 (Currency: USD Millions)
 
+[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/en-in/microsoft-365/excel)
+[![Financial Analytics](https://img.shields.io/badge/Corporate-Financial%20Analytics-003B71?style=for-the-badge)]()
 
-A professional Financial Analysis Dashboard built using \*\*Microsoft Power BI\*\* to monitor business financial performance, analyze profitability, track expenses, evaluate budget performance, and understand cash flow trends.
+</div>
 
+---
 
+## 📊 Project Overview
 
-This project provides management with a consolidated view of financial performance through interactive visualizations, KPI monitoring, year-over-year comparisons, and business insights.
+This project presents an interactive **Financial Analysis Dashboard** designed in **Microsoft Power BI** to track corporate revenue, operating expenses, gross and net profitability, EBITDA, cash flow, budget variances, and top-performing products.
 
+Built with a dark executive UI, multi-dimensional slicers, and modular report navigation (**Home**, **Financial Analysis**, **Sales**, **Customers**, **Products**, **Operations**), the dashboard enables leadership and FP&A teams to evaluate financial performance at both consolidated and granular levels.
 
+### 🎯 Business Objectives
 
-\---
+- Monitor core P&L metrics including Revenue, Expenses, Gross Profit, Net Profit, Net Profit Margin, and EBITDA.
+- Track year-over-year (YoY) growth and budget-to-actual variances across key financial lines.
+- Analyze monthly revenue vs. expense trajectories and margin stability over the fiscal year.
+- Break down revenue by business unit and expenses by functional cost category.
+- Evaluate monthly cash inflows, outflows, and net cash flow alongside top product profitability.
 
+---
 
+## 🖼️ Dashboard Preview
 
-\## 📸 Dashboard Preview
+### Financial Analysis View
 
+<img src="Screenshots/finance_charcoal_preview.png" alt="Financial Analysis Dashboard" width="100%">
 
+<br>
+*Executive financial performance overview displaying KPI cards, revenue vs. expense trends, profitability analysis, business unit contribution, expense breakdown, actual vs. budget comparison, profit margin trend, cash flow analysis, top products, and automated key insights.*
 
-!\[Financial Analysis Dashboard](images/financial-analysis-dashboard.png)
+---
 
+## 📈 Key Performance Indicators
 
+The dashboard highlights the following key financial metrics (shown for **Year: 2025**, **Jan 1, 2025 – Dec 31, 2025**):
 
-\---
-
-
-
-\## 🎯 Project Objective
-
-
-
-The objective of this project is to develop an interactive financial reporting solution that helps management:
-
-
-
-\- Monitor overall financial performance.
-
-\- Analyze revenue, expenses, and profitability.
-
-\- Track actual performance against budget.
-
-\- Evaluate business unit and product-level contributions.
-
-\- Monitor cash inflows and outflows.
-
-\- Identify financial trends and potential cost-control opportunities.
-
-\- Support data-driven business decisions.
-
-
-
-\## 📌 Key Performance Indicators (KPIs)
-
-
-
-The dashboard tracks the following financial metrics:
-
-
-
-| KPI | Value | Purpose |
-
+| KPI | Dashboard Value | YoY Comparison |
 |---|---:|---|
+| Total Revenue | $12.48M | ▲ 8.4% vs. last year |
+| Total Expenses | $7.32M | ▲ 5.2% vs. last year |
+| Gross Profit | $5.16M | ▲ 13.3% vs. last year |
+| Net Profit | $2.87M | ▲ 18.3% vs. last year |
+| Net Profit Margin | 23.0% | ▲ 1.9 pp vs. last year |
+| EBITDA | $3.95M | ▲ 16.8% vs. last year |
+| Cash Flow | $3.42M | ▲ 12.6% vs. last year |
+| Budget Variance | -2.3% | ▲ 4.6 pp vs. last year |
 
-| Total Revenue | $12.48M | Measures overall business revenue |
+*Values are displayed as presented in the portfolio dashboard screenshot.*
 
-| Total Expenses | $7.32M | Tracks total operating expenses |
+---
 
-| Gross Profit | $5.16M | Evaluates profitability after direct costs |
+## 📊 Dashboard Features & Analysis
 
-| Net Profit | $2.87M | Measures overall business profitability |
+### 1️⃣ Revenue, Expense & Margin Trends
 
-| Net Profit Margin | 23.0% | Measures profit as a percentage of revenue |
+Tracks monthly top-line, cost, and profitability progression across the 12-month period.
 
-| EBITDA | $3.95M | Evaluates operating financial performance |
+**Key visualizations:**
+- **Revenue vs Expenses Trend:** Dual line chart comparing monthly revenue growth (reaching **$1.26M** in Dec) against monthly expenses (**$0.70M** in Dec).
+- **Profitability Analysis:** Clustered column chart tracking monthly **Gross Profit** (peaking at **$0.56M** in Dec) and **Net Profit** (**$0.28M** in Dec).
+- **Profit Margin Trend:** Monthly net margin line showing steady margin performance across the year, closing at **21.9%** in December.
 
-| Cash Flow | $3.42M | Monitors cash generation |
+### 2️⃣ Business Unit & Cost Structure Breakdown
 
-| Budget Variance | -2.3% | Highlights budget performance |
+Evaluates revenue sources and operating cost drivers across the organization.
 
+**Key visualizations:**
+- **Revenue by Business Unit:** Horizontal bar breakdown totaling **$12.48M (100%)** across **Products** ($4.25M / 34.0%), **Services** ($3.09M / 24.8%), **Consulting** ($2.40M / 19.2%), **Support** ($1.80M / 14.4%), and **Other** ($0.95M / 7.6%).
+- **Expense Breakdown:** Donut chart detailing **$7.32M** in total expenses across **Salaries & Benefits** ($2.82M / 38.5%), **Operations** ($1.64M / 22.4%), **Marketing** ($0.94M / 12.8%), **Technology** ($0.78M / 10.6%), and **Other** ($1.15M / 15.7%).
 
+### 3️⃣ Budget Variance & Cash Flow Monitoring
 
-\*Figures are based on the dashboard snapshot.\*
+Compares financial execution against plan and tracks liquidity generation.
 
+**Key visualizations:**
+- **Actual vs Budget:** Grouped column comparison with variance callouts across **Revenue** (+4.2% above budget), **Expenses** (+2.1% above budget), **Gross Profit** (+7.3% above budget), and **Net Profit** (+12.3% above budget).
+- **Cash Flow Analysis:** Combo column and line chart tracking monthly **Cash Inflow**, **Cash Outflow**, and **Net Cash Flow** (reaching **$0.43M** in Dec).
 
+### 4️⃣ Product Profitability & Executive Insights
 
-\## 📈 Dashboard Features
+Highlights top revenue-generating product lines and summarizes key takeaways.
 
+**Key components:**
+- **Top Performing Products:** Ranked table with conditional margin formatting across **Laptop** ($2,848,276 revenue / $926,310 profit / 32.5% margin), **Smartphone** ($2,408,652 / $719,821 / 29.9%), **Tablet** ($1,235,411 / $312,889 / 25.3%), **Accessories** ($983,571 / $221,587 / 22.5%), and **Wearables** ($764,879 / $160,046 / 20.9%).
+- **Key Insights Card:** Dynamic summary highlighting YoY revenue growth, margin expansion, marketing cost control against budget, and YoY cash flow strength.
 
+---
 
-\### 1. Revenue vs Expenses Trend
+## 💡 Key Business Insights
 
-\- Monthly revenue and expense tracking.
+Based on the displayed Financial Analysis view:
 
-\- Identifies financial growth patterns.
+| Business Area | Key Insight |
+|---|---|
+| Revenue Performance | Total revenue grew **8.4% YoY** to **$12.48M** (4.2% ahead of budget), led by **Products** (34.0%) and **Services** (24.8%). |
+| Profitability Expansion | Net profit rose **18.3% YoY** to **$2.87M**, lifting Net Profit Margin by **1.9 percentage points** to **23.0%**. |
+| Operating Cost Control | Total expenses reached **$7.32M** (+5.2% YoY, +2.1% vs. budget), with **Salaries & Benefits** representing **38.5%** of total spend. |
+| Cash Flow Strength | Net cash flow reached **$3.42M**, up **12.6% YoY**, with consistent monthly positive net inflows. |
+| Top Product Driver | **Laptops** led product performance with **$2.85M** in revenue and a **32.5%** profit margin. |
 
-\- Compares revenue generation against spending.
+---
 
+## 📉 Visualizations Used
 
+The dashboard combines multiple Power BI visual types and interactive controls:
 
-\### 2. Profitability Analysis
+- **KPI Cards** — 8 executive financial metrics with YoY variance indicators.
+- **Line Charts** — Monthly Revenue vs. Expenses and Profit Margin trends.
+- **Clustered Column Charts** — Monthly Profitability Analysis and Actual vs. Budget comparisons.
+- **Combo Column & Line Chart** — Cash Inflow, Cash Outflow, and Net Cash Flow tracking.
+- **Horizontal Bar Chart** — Revenue by Business Unit with totals.
+- **Donut Chart** — Expense Breakdown by cost category.
+- **Table Visual** — Top Performing Products with conditional profit margin bars/colors.
+- **Slicers & Navigation Panel** — Filters for `Year`, `Month`, `Region`, `Business Unit`, `Department`, `Product`, `Customer`, and `Expense Category`, plus left-rail report navigation.
 
-\- Gross profit and net profit comparison.
+---
 
-\- Monthly profitability tracking.
+## 🛠️ Tools & Technologies
 
-\- Helps evaluate overall financial performance.
+| Tool | Purpose |
+|---|---|
+| Microsoft Power BI | Interactive dashboard development, custom dark theme UI, and navigation |
+| Power Query | Data cleaning, transformation, and schema preparation |
+| DAX | Financial KPIs, YoY comparisons, margin percentages, and budget variance calculations |
+| Microsoft Excel | Source financial dataset preparation |
 
+---
 
-
-\### 3. Revenue by Business Unit
-
-\- Revenue contribution by business unit.
-
-\- Compares Products, Services, Consulting, Support, and Other.
-
-\- Identifies major revenue-generating segments.
-
-
-
-\### 4. Expense Breakdown
-
-\- Expense distribution by category.
-
-\- Salaries \& Benefits, Operations, Marketing, Technology, and Other.
-
-\- Identifies major cost components.
-
-
-
-\### 5. Actual vs Budget Analysis
-
-\- Compares actual financial performance against budget.
-
-\- Tracks revenue, expenses, gross profit, and net profit.
-
-\- Highlights budget deviations.
-
-
-
-\### 6. Profit Margin Trend
-
-\- Monthly net profit margin monitoring.
-
-\- Identifies profitability improvements and fluctuations.
-
-
-
-\### 7. Cash Flow Analysis
-
-\- Cash inflow and outflow monitoring.
-
-\- Net cash flow tracking.
-
-\- Provides visibility into liquidity trends.
-
-
-
-\### 8. Top Performing Products
-
-\- Product-level revenue analysis.
-
-\- Profit and profit margin comparison.
-
-\- Identifies high-performing products.
-
-
-
-\### 9. Key Business Insights
-
-\- Highlights important financial movements.
-
-\- Identifies revenue and profitability improvements.
-
-\- Flags expenses exceeding budget.
-
-\- Summarizes cash flow performance.
-
-
-
-\---
-
-
-
-\## 🔍 Key Business Insights
-
-
-
-Based on the dashboard:
-
-
-
-\- \*\*Revenue Growth:\*\* Revenue increased by 8.4% compared with the previous year.
-
-\- \*\*Profitability Improvement:\*\* Net profit increased by 18.3%, with a 1.9 percentage-point improvement in net profit margin.
-
-\- \*\*Expense Monitoring:\*\* Expenses were 2.1% over budget, highlighting an opportunity for better cost control.
-
-\- \*\*Cash Flow Performance:\*\* Cash flow reached $3.42M, reflecting 12.6% year-over-year growth.
-
-\- \*\*Business Unit Contribution:\*\* Products generated the highest revenue contribution at 34.0%.
-
-\- \*\*Product Performance:\*\* Laptop ranked first in revenue among the top five products.
-
-
-
-\---
-
-
-
-\## 🛠️ Tools \& Technologies
-
-
-
-\- \*\*Microsoft Power BI Desktop\*\* – Dashboard development and data visualization.
-
-\- \*\*Power Query\*\* – Data transformation and preparation.
-
-\- \*\*DAX (Data Analysis Expressions)\*\* – Financial KPI calculations and analytical measures.
-
-\- \*\*Data Modeling\*\* – Organizing financial data for reporting and analysis.
-
-
-
-\*Technologies listed should reflect the tools and techniques actually used in the project.\*
-
-
-
-\## 📊 Interactive Dashboard Capabilities
-
-
-
-The dashboard includes interactive filters for:
-
-
-
-\- Year
-
-\- Month
-
-\- Region
-
-\- Business Unit
-
-\- Department
-
-\- Product
-
-\- Customer
-
-\- Expense Category
-
-
-
-These filters allow users to explore financial performance from different business perspectives.
-
-
-
-\## 💼 Business Value
-
-
-
-This dashboard demonstrates how financial data can be transformed into meaningful management information.
-
-
-
-It helps decision-makers understand:
-
-
-
-\- Where revenue is generated.
-
-\- Where expenses are increasing.
-
-\- Which business units contribute the most.
-
-\- How actual performance compares with budget.
-
-\- Whether profitability is improving.
-
-\- How efficiently the business manages cash flow.
-
-
-
-\## 📂 Project Structure
-
-
+## 📂 Repository Structure
 
 ```text
-
 Financial-Analysis-Dashboard/
-
 │
-
-├── images/
-
-│   └── financial-analysis-dashboard.png
-
+├── README.md
 │
-
+├── Screenshots/
+│   └── Financial Analysis Dashboard.png
+│
 ├── dataset/
-
-│   └── financial\_data.xlsx
-
+│   └── Financial_Analysis_Dataset.xlsx
 │
-
-├── PowerBI/
-
-│   └── Financial\_Analysis\_Dashboard.pbix
-
-│
-
-└── README.md
-
+└── dashboard/
+    └── Financial_Analysis_Dashboard.pbix
 ```
 
+*Repository structure is a suggested organization. Include only files that are actually available in your project.*
 
+---
 
-\## 🚀 Future Enhancements
+## 🚀 How to Explore the Project
 
+1. Download or clone this repository.
+2. Open the dataset in Microsoft Excel to explore the source data.
+3. Open the `.pbix` file using Power BI Desktop.
+4. Explore the interactive dashboard.
+5. Use the Financial Year and State filters to analyze different business periods and regions.
 
+---
 
-\- Automated monthly financial reporting.
+## 🎓 Skills Demonstrated
 
-\- Advanced variance analysis.
+- Financial Data Analysis
+- Banking KPI Analysis
+- Business Intelligence
+- Data Cleaning & Transformation
+- Power Query
+- DAX Measures
+- Data Modeling
+- Interactive Dashboard Development
+- Customer Segmentation
+- Financial Performance Reporting
+- Business Insight Generation
 
-\- Accounts Receivable and Accounts Payable monitoring.
+---
 
-\- Working capital analysis.
+## 👨‍💻 Author
 
-\- Financial forecasting.
+**S. Sathiyamoorthi**
 
-\- Automated report distribution.
+Aspiring Data Analyst | Power BI Developer
 
+📊 Specialization: Financial Analytics | Business Intelligence | Data Visualization
 
+🔗 LinkedIn: [www.linkedin.com/in/sathiyamoorthi-s-mis]
 
-\## 👨‍💻 Author
+---
 
+⭐ **If you find this project useful, consider giving this repository a star!**
 
-
-\*\*S. Sathiyamoorthi\*\*
-
-
-
-Aspiring Finance MIS Executive | Power BI | Advanced Excel | SQL | Financial Reporting \& Automation
-
-
-
-📧 Email: Sathiyamoorthi.s.ba@gmail.com
-
-
-
-🔗 LinkedIn: \[Connect with me](https://www.linkedin.com/in/sathiyamoorthi-s-mis)
-
-
-
-\---
-
-
-
-⭐ If you find this project useful, feel free to explore the repository and share your feedback.
-
-
-
-\*\*Turning Financial Data into Meaningful Business Decisions.\*\*
-
+*This project is developed as a portfolio demonstration of banking analytics and business intelligence using Microsoft Power BI. Unless independently verified, the dashboard figures should be treated as illustrative portfolio data rather than official Bank of Baroda financial disclosures.*
